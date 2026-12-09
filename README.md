@@ -105,6 +105,13 @@ npx skills add GoogleCloudPlatform/google-cloud-storage-plugin --skill google-cl
     direct storage reads, deploy tuned mounts on GKE, Compute Engine, and Cloud
     Run, size the file, stat, and list caches, keep file writes and ML
     checkpointing safe, and diagnose slow or costly mounts with gcsfuse metrics.
+-   [**Google Cloud Storage Rapid Bucket Architect**](./skills/google-cloud-storage-rapid-bucket-architect/)
+    — Architect, provision, diagnose, and optimize workloads on Cloud Storage
+    Rapid Bucket (zonal buckets): move off stateless object-storage patterns
+    onto stateful gRPC bidirectional streaming, unfinalized appends, and tailing
+    reads; verify Direct Connectivity (DirectPath); saturate 100+ Gbps line
+    rate; and tune Rapid-enabled SDKs (C++, Go, Java, Python, Rust), connectors
+    (gcsfuse, gcsfs, Hadoop/Spark), and AI/ML workloads.
 -   [**Google Cloud Storage Diagnostic**](./skills/google-cloud-storage-diagnostic/)
     — Root-cause access failures: diagnose 403 Permission Denied and other
     access errors by analyzing IAM policy bindings, ACLs, Uniform Bucket-Level
